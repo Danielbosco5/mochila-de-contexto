@@ -1,0 +1,31 @@
+{
+  "limite": 2000,
+  "reserva": 600,
+  "trechos": [
+    {
+      "id": "Regulamento",
+      "tokens": 960,
+      "valor": 10
+    },
+    {
+      "id": "Calendário",
+      "tokens": 630,
+      "valor": 8
+    },
+    {
+      "id": "Horários",
+      "tokens": 540,
+      "valor": 7
+    },
+    {
+      "id": "Contatos",
+      "tokens": 210,
+      "valor": 3
+    },
+    {
+      "id": "Anexos",
+      "tokens": 470,
+      "valor": 4
+    }
+  ]
+}
